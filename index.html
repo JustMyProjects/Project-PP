@@ -1,0 +1,19 @@
+<dialog id="mi-popup">
+  <h3>¡Sigo aquí! :v</h3>
+  <p>Este popup volverá en 3 segundos después de cerrarlo.</p>
+  <button id="btn-cerrar">Cerrar</button>
+</dialog>
+
+<script>
+  const popup = document.getElementById('mi-popup');
+  const btnCerrar = document.getElementById('btn-cerrar');
+
+  // Se abre 1 segundo después de entrar a la página
+  setTimeout(() => popup.showModal(), 1000);
+
+  btnCerrar.addEventListener('click', () => {
+    popup.close();
+    // Vuelve a abrirse 3 segundos (3000 ms) después de cerrarse
+    setTimeout(() => popup.showModal(), 3000);
+  });
+</script>
